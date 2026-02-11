@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Campus Route Finder</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e3a5f">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="app-container">
+    <div class="card">
+
+        <div class="header">
+            <h1>Smart Campus Route Finder</h1>
+            <p>Navigate your campus intelligently</p>
+        </div>
+
+        <div class="form-group">
+            <label>From Location</label>
+            <div class="select-row">
+                <select id="source">
+                    <option value="A">Main Gate</option>
+                    <option value="B">Library</option>
+                    <option value="C">Computer Department</option>
+                    <option value="D">Canteen</option>
+                    <option value="E">Hostel</option>
+                    <option value="F">Mechanical Department</option>
+                    <option value="G">Civil Department</option>
+                    <option value="H">IT Department</option>
+                    <option value="I">EXTC Department</option>
+                    <option value="J">Chemical Department</option>
+                </select>
+                <button class="swap-btn" id="swapBtn">⇄</button>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Destination</label>
+            <select id="destination">
+                <option value="A">Main Gate</option>
+                <option value="B">Library</option>
+                <option value="C">Computer Department</option>
+                <option value="D">Canteen</option>
+                <option value="E">Hostel</option>
+                <option value="F">Mechanical Department</option>
+                <option value="G">Civil Department</option>
+                <option value="H">IT Department</option>
+                <option value="I">EXTC Department</option>
+                <option value="J">Chemical Department</option>
+            </select>
+        </div>
+
+        <button class="route-btn" id="routeBtn">
+            Find Optimal Route
+        </button>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="result-box" id="result"></div>
+
+        <div class="graph-container">
+            <svg id="graphSVG" width="100%" height="260"></svg>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
